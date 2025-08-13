@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://moplc7v5cfdf"]
+
+[ext_resource type="Texture2D" uid="uid://cqmta3adselk4" path="res://textures/space layers tex/space texture layer 2.png" id="1_yargx"]
+
+[resource]
+transparency = 1
+albedo_texture = ExtResource("1_yargx")
+uv1_scale = Vector3(3, 3, 3)
+uv1_offset = Vector3(-0.4, 1.135, 0)
+disable_receive_shadows = true

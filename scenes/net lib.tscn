@@ -1,0 +1,77 @@
+[gd_scene load_steps=11 format=3 uid="uid://dgxkotp8rrabu"]
+
+[ext_resource type="PackedScene" uid="uid://s7d8i4r7iuld" path="res://models/net tile no tex.glb" id="1_yibyo"]
+[ext_resource type="Material" uid="uid://ylardxl1a5gb" path="res://textures/png tileset/1.tres" id="2_26jv7"]
+[ext_resource type="Material" uid="uid://b28r5clb0cswr" path="res://textures/png tileset/2.tres" id="3_5w75m"]
+[ext_resource type="Material" uid="uid://by2ggy4yobwgr" path="res://textures/png tileset/3.tres" id="4_n6nxh"]
+[ext_resource type="Material" uid="uid://bafgquydqghek" path="res://textures/png tileset/4.tres" id="5_51ae4"]
+[ext_resource type="Material" uid="uid://cglpdic8fljll" path="res://textures/png tileset/5.tres" id="6_us0hn"]
+[ext_resource type="Material" uid="uid://dlrvak4hsvnhb" path="res://textures/png tileset/6.tres" id="7_shpvn"]
+[ext_resource type="Material" uid="uid://f3oyyw0mqvex" path="res://textures/png tileset/7.tres" id="8_x6w71"]
+[ext_resource type="Material" uid="uid://lvt74lmls8bf" path="res://textures/png tileset/8.tres" id="9_r5sun"]
+[ext_resource type="Material" uid="uid://cwpwp5q0y411e" path="res://textures/png tileset/9.tres" id="10_he7ah"]
+
+[node name="Node3D" type="Node3D"]
+
+[node name="net tile no tex" parent="." instance=ExtResource("1_yibyo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -3)
+
+[node name="Plane" parent="net tile no tex" index="0"]
+material_override = ExtResource("2_26jv7")
+
+[node name="net tile no tex2" parent="." instance=ExtResource("1_yibyo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3)
+
+[node name="Plane" parent="net tile no tex2" index="0"]
+material_override = ExtResource("3_5w75m")
+
+[node name="net tile no tex3" parent="." instance=ExtResource("1_yibyo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -3)
+
+[node name="Plane" parent="net tile no tex3" index="0"]
+material_override = ExtResource("4_n6nxh")
+
+[node name="net tile no tex4" parent="." instance=ExtResource("1_yibyo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 0)
+
+[node name="Plane" parent="net tile no tex4" index="0"]
+material_override = ExtResource("5_51ae4")
+
+[node name="net tile no tex5" parent="." instance=ExtResource("1_yibyo")]
+
+[node name="Plane" parent="net tile no tex5" index="0"]
+material_override = ExtResource("6_us0hn")
+
+[node name="net tile no tex6" parent="." instance=ExtResource("1_yibyo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 0)
+
+[node name="Plane" parent="net tile no tex6" index="0"]
+material_override = ExtResource("7_shpvn")
+
+[node name="net tile no tex7" parent="." instance=ExtResource("1_yibyo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 3)
+
+[node name="Plane" parent="net tile no tex7" index="0"]
+material_override = ExtResource("8_x6w71")
+
+[node name="net tile no tex8" parent="." instance=ExtResource("1_yibyo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3)
+
+[node name="Plane" parent="net tile no tex8" index="0"]
+material_override = ExtResource("9_r5sun")
+
+[node name="net tile no tex9" parent="." instance=ExtResource("1_yibyo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 3)
+
+[node name="Plane" parent="net tile no tex9" index="0"]
+material_override = ExtResource("10_he7ah")
+
+[editable path="net tile no tex"]
+[editable path="net tile no tex2"]
+[editable path="net tile no tex3"]
+[editable path="net tile no tex4"]
+[editable path="net tile no tex5"]
+[editable path="net tile no tex6"]
+[editable path="net tile no tex7"]
+[editable path="net tile no tex8"]
+[editable path="net tile no tex9"]

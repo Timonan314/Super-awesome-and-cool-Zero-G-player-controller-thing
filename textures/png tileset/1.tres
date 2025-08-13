@@ -1,0 +1,7 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://ylardxl1a5gb"]
+
+[ext_resource type="Texture2D" uid="uid://mq1wyrdayp1d" path="res://textures/png tileset/1.png" id="1_x0x8a"]
+
+[resource]
+transparency = 1
+albedo_texture = ExtResource("1_x0x8a")
