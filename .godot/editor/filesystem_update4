@@ -1,1 +1,6 @@
 res://scenes/main.tscn
+res://textures/space layers tex/layer 3.tres
+res://textures/ship tex/wall.tres
+res://textures/ship tex/floor.tres
+res://textures/space layers tex/layer 2.tres
+res://scenes/label_manager.gd
