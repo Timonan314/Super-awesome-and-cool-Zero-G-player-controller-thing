@@ -1,5 +1,6 @@
 extends Node3D
 @onready var intro_label: Label3D = $"intro label"
+@onready var interact_next_message: Label3D = $"Interact_Next Message"
 @onready var thrust_label: Label3D = $"thrust label"
 @onready var gpu_particles_3d: GPUParticles3D = $"../Thruster Flame/GPUParticles3D"
 @onready var gpu_particles_3d_2: GPUParticles3D = $"../Thruster Flame/GPUParticles3D2"
@@ -9,6 +10,9 @@ extends Node3D
 @onready var plane: MeshInstance3D = $"../test tile tex/Plane"
 @onready var plane_001: MeshInstance3D = $"../test tile tex/Plane_001"
 @onready var plane_002: MeshInstance3D = $"../test tile tex/Plane_002"
+@onready var lander_label: Label3D = $"lander label"
+@onready var top_left: Label = $"CanvasLayer/top left"
+@onready var dome_pc_label: Label3D = $"dome pc label"
 
 const intro_1 = "*Controllers VERY recommended*
 Controls (for ps4 controller/keyboard):
@@ -16,12 +20,6 @@ Left joystick/wasd - Push in a direction
 Right Bumper/R - Respawn
 X/space - Grab onto a net
 Square/shift - Interact/Next Message"
-const intro_1_2 = "*Controllers VERY recommended*
-Controls (for ps4 controller/keyboard):
-Left joystick/wasd - Push in a direction
-Right Bumper/R - Respawn
-X/space - Grab onto a net
-*Square/shift - Interact/Next Message*"
 const intro_2 = "Your Goal:
 Descend to the planet below, using the lander in the middle of the ship
 Step One:
@@ -29,17 +27,28 @@ Stop the ship by turning off the thrusters at the base of the ship"
 const thrust_1 = "press 'Square' to shut off the thrusters, and stop the ship"
 const thrust_2 = "Step Two:
 Enter the lander in the centre of the ship, and descend onto the planet"
+const lander_1 = "Click 'Square' to insert keycard"
+const lander_0 = "go stop the ship before starting the lander"
 var ship_speed = 0.005
 var intro_selection = 1
 var thrust_selection = 0
 var in_thrust_pc = false
+var lander_selection = 0
+var in_lander_pc = false
+@onready var timer: Timer = $Timer
+var intro_colour = "ffffff"
+var in_dome_pc = false
+const dome_1 = "Press 'Square' to turn on the PC"
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	intro_label.text = intro_1
+	timer.start()
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
-	print(ship_speed)
+	print(in_dome_pc)
+	print(Global.stage)
 	if thrust_selection > 1:
 		if not(ship_speed - 0.00001 == 0 or ship_speed - 0.00001 < 0):
 			ship_speed -= 0.000035
@@ -49,24 +58,47 @@ func _process(_delta: float) -> void:
 	plane_001.material_override.uv1_offset.y -= ship_speed
 	plane_002.material_override.uv1_offset.y -= ship_speed
 	if Input.is_action_just_pressed("square"):
-		intro_selection += 1
+		if Global.stage == 1:
+			intro_selection += 1
 	if Input.is_action_just_pressed("square") and in_thrust_pc == true:
+		Global.stage += 1
 		thrust_selection += 1
+		lander_label.text = ""
 		gpu_particles_3d.emitting = false
 		gpu_particles_3d_2.emitting = false
 		gpu_particles_3d_3.emitting = false
 		gpu_particles_3d_4.emitting = false
 		gpu_particles_3d_5.emitting = false
-	if intro_selection == 1 and intro_label.text == intro_1_2:
+	if intro_selection == 1:
 		intro_label.text = intro_1
-	elif intro_selection == 1 and intro_label.text == intro_1:
-		intro_label.text = intro_1_2
 	if intro_selection == 2:
 		intro_label.text = intro_2
+		interact_next_message.visible = false
 	if thrust_selection == 1:
 		thrust_label.text = thrust_1
 	if thrust_selection == 2:
 		thrust_label.text = thrust_2
+	if lander_selection == 1:
+		if Global.stage == 2 and in_lander_pc == true:
+			lander_label.text = lander_1
+		elif in_lander_pc == true:
+			lander_label.text = lander_0
+	if lander_selection == 2:
+		lander_label.text = "NO ACCESS"
+		lander_label.modulate = "ff0000"
+	if Global.stage == 2:
+		if Input.is_action_just_pressed("square") and in_lander_pc == true:
+			if Global.stage == 2:
+				Global.stage = 3
+			lander_selection += 1
+			lander_label.modulate = "ff0000"
+			top_left.visible = true
+	if top_left.visible == true and in_lander_pc == false:
+		top_left.visible = false
+	if Global.stage == 3 and in_lander_pc == true:
+		top_left.visible = true
+	if in_dome_pc == true and Global.stage == 3:
+		dome_pc_label.text = dome_1
 func _on_area_3d_body_entered(body: Node3D) -> void:
 	if body.name == "Player":
 		in_thrust_pc = true
@@ -75,3 +107,27 @@ func _on_area_3d_body_entered(body: Node3D) -> void:
 func _on_area_3d_body_exited(body: Node3D) -> void:
 	if body.name == "Player":
 		in_thrust_pc = false
+func _on_lander_hitbox_body_entered(body: Node3D) -> void:
+	if body.name == "Player":
+		in_lander_pc = true
+		if lander_selection == 0:
+			lander_selection += 1
+func _on_lander_hitbox_body_exited(body: Node3D) -> void:
+	if body.name == "Player":
+		in_lander_pc = false
+
+func _on_timer_timeout() -> void:
+	timer.start()
+	if interact_next_message.modulate == Color(0.9804, 1.0, 0.3608, 1.0):
+		interact_next_message.modulate = Color(1.0, 1.0, 1.0, 1.0)
+	else:
+		interact_next_message.modulate = Color(0.9804, 1.0, 0.3608, 1.0)
+
+
+func _on_pc_hit_body_entered(body: Node3D) -> void:
+	if body.name == "Player":
+		in_dome_pc = true
+
+func _on_pc_hit_body_exited(body: Node3D) -> void:
+	if body.name == "Player":
+		in_dome_pc = false

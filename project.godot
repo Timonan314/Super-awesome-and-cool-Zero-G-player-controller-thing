@@ -15,6 +15,10 @@ run/main_scene="uid://c3mrlxyvx1kx1"
 config/features=PackedStringArray("4.4", "Mobile")
 config/icon="res://addons/icon.svg"
 
+[autoload]
+
+Global="*res://scripts/Global.gd"
+
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/wakatime/plugin.cfg")
@@ -72,5 +76,6 @@ square={
 [rendering]
 
 renderer/rendering_method="mobile"
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=5
 anti_aliasing/quality/msaa_3d=3
 anti_aliasing/quality/screen_space_aa=1

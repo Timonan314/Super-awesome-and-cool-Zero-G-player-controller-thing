@@ -1,5 +1,6 @@
-[gd_scene load_steps=112 format=4 uid="uid://c3mrlxyvx1kx1"]
+[gd_scene load_steps=115 format=4 uid="uid://c3mrlxyvx1kx1"]
 
+[ext_resource type="Script" uid="uid://ch48177rh34uc" path="res://scripts/Global.gd" id="1_jbj1t"]
 [ext_resource type="PackedScene" uid="uid://wmskj6ey3bni" path="res://scenes/player.tscn" id="1_sugp2"]
 [ext_resource type="PackedScene" uid="uid://6j1t0ryf1bky" path="res://models/ship 5.0.glb" id="4_trceg"]
 [ext_resource type="Material" uid="uid://boxe3d8ajpwrh" path="res://textures/ship tex/thruster.tres" id="5_a8y0u"]
@@ -62,8 +63,8 @@ size = Vector3(6.29376, 1, 1.84314)
 size = Vector3(4.81557, 1, 4.67163)
 
 [sub_resource type="Gradient" id="Gradient_o6xl0"]
-offsets = PackedFloat32Array(0, 0.394649, 1)
-colors = PackedColorArray(0.27, 0.48, 0.9, 1, 1, 0.484333, 0.09, 1, 1, 0.1, 0, 1)
+offsets = PackedFloat32Array(0, 0.364286, 1)
+colors = PackedColorArray(1, 1, 1, 1, 1, 0.484333, 0.09, 1, 1, 0.1, 0, 1)
 
 [sub_resource type="GradientTexture1D" id="GradientTexture1D_tipki"]
 gradient = SubResource("Gradient_o6xl0")
@@ -189,6 +190,38 @@ data = PackedVector3Array(-4.0036, -1, 0.7443, -1, 1, -0.2947, -4.0036, 1, 0.744
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_y6deb"]
 size = Vector3(0.521729, 1.99652, 0.9328)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qp6eo"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_bp4c0"]
+_surfaces = [{
+"aabb": AABB(-23.1618, -0.789845, -20.2217, 46.4586, 1e-05, 38.9453),
+"format": 34896613377,
+"index_count": 246,
+"index_data": PackedByteArray("AAABAAIAAQADAAIAAAAEAAEAAQAFAAMABAAAAAYABQAHAAMABAAGAAgABQAJAAcACgAIAAYACQALAAcACgAGAAwACQANAAsADgAKAAwADQAPAAsADgAMABAADQARAA8AEgAOABAAEQATAA8AEgAQABQAEQAVABMAFgASABQAFQAXABMAFgAUABgAFQAZABcAGgAWABgAGQAbABcAGgAYABwAGQAdABsAHgAaABwAHQAfABsAHgAcACAAHQAhAB8AIgAeACAAIQAjAB8AIgAgACQAIQAlACMAJgAiACQAJQAnACMAJgAkACgAJQApACcAKgAmACgAKQArACcAKgAoACwAKQAtACsALgAqACwALQAvACsALgAsADAALQAxAC8AMgAuADAAMQAzAC8AMgAwADQAMQA1ADMANgAyADQANQA3ADMANgA0ADgANQA5ADcAOgA2ADgAOQA7ADcAOQA8ADsAPAA9ADsAPAA+AD0APgA/AD0APgBAAD8AQABBAD8AQABCAEEAQgBDAEEAQgBEAEMARABFAEMARABGAEUARgBHAEUARgBIAEcASABJAEcASABKAEkASgBLAEkASgA6AEsAOgA4AEsASgBMADoASgBNAEwATQBOAEwATQBPAE4ATwBQAE4ATwBRAFAA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 82,
+"vertex_data": PackedByteArray("fmyGAaUtAADCkoYBAAAAAMKShgGlLQAAlqmGAcE4AAB+bIYBAAAAALW1hgGYEAAAB2oAAMUuAACJtYYBhkUAAO5RAAAbDAAAOMqGAbMiAABNRAAAdxQAAFO/hgFNVAAA/l8AABEzAAC124YBTzoAAGkyAAArJQAAOMCGAcpUAAAaUwAArTsAAPjnhgHcVgAAWiIAAE88AAD6soYBeFwAAF1GAADPSQAAtPSGAQFgAAChGAAAdFQAAP6qhgGpawAAHEAAAARUAACw/IYBDnAAAH8NAACqXgAAEaWGATJ6AAAPTAAA+V0AAP//hgEVfwAAVAMAAEZuAAB2pYYBAY0AANRVAABebQAA/f2GAcORAAAAAAAATIQAACWqhgFZngAAw1kAAAp+AABM+IYBjKIAAPUBhgHLlAAAnrGGAZypAAA2WYYBtY4AALPphgH6swAAKQgAAHClAAAJtoYB7K4AAAtYAABCmAAAKt2GAYO5AAA/FQAAp7MAALqyhgGqtAAABlQAANahAADr2IYBdsIAAB8ihgEXuAAAM6aGAdLCAAD5SYYByKwAAC/JhgGH3AAA8SWGAZ3BAADXl4YBoswAAMpLhgEeswAAYraGAWvtAAABKoYBLcgAAH2NhgEj0QAACKyGAe3xAAB3hoYBVNEAACOUhgE//AAAX32GARfSAADFfIYB//8AAHpqhgFLzgAAS2SGAZz7AAAQW4YBOsUAAINNhgEz8AAAxFCGAbi5AADxPYYBfOMAAHlOhgHvtQAAmDWGAevaAADqTYYBWbUAAFcyhgGn1QAAfUyGAdmzAACxJ4YBVsYAABgzhgHF2AAAAyAAAArHAAD+LwAA4OAAAHgJAAA42gAAdBkAAA/0AAA=")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_n6f6y"]
+resource_name = "ship 5_0_Plane"
+_surfaces = [{
+"aabb": AABB(-23.1618, -0.789845, -20.2217, 46.4586, 1e-05, 38.9453),
+"attribute_data": PackedByteArray("AAD/////AAD//////////wAAAAD//wAA/////////////wAA//8AAP//AAD/////////////AAD//wAA/////////////wAA//8AAP////////////8AAP//AAD/////////////AAD//wAA/////////////wAA//8AAP////////////8AAP//AAD/////////////AAD//wAA/////////////wAA//8AAP////////////8AAP//AAD/////////////AAD//wAA/////////////wAA//8AAP////////////8AAP//AAD///////8AAP///////wAA////////AAD///////8AAP///////wAA////////AAD///////8AAP///////wAA////////AAD//wAA//8AAP//AAD//wAA//8AAA=="),
+"format": 34896613399,
+"index_count": 246,
+"index_data": PackedByteArray("AAABAAIAAQADAAIAAAAEAAEAAQAFAAMABAAAAAYABQAHAAMABAAGAAgABQAJAAcACgAIAAYACQALAAcACgAGAAwACQANAAsADgAKAAwADQAPAAsADgAMABAADQARAA8AEgAOABAAEQATAA8AEgAQABQAEQAVABMAFgASABQAFQAXABMAFgAUABgAFQAZABcAGgAWABgAGQAbABcAGgAYABwAGQAdABsAHgAaABwAHQAfABsAHgAcACAAHQAhAB8AIgAeACAAIQAjAB8AIgAgACQAIQAlACMAJgAiACQAJQAnACMAJgAkACgAJQApACcAKgAmACgAKQArACcAKgAoACwAKQAtACsALgAqACwALQAvACsALgAsADAALQAxAC8AMgAuADAAMQAzAC8AMgAwADQAMQA1ADMANgAyADQANQA3ADMANgA0ADgANQA5ADcAOgA2ADgAOQA7ADcAOQA8ADsAPAA9ADsAPAA+AD0APgA/AD0APgBAAD8AQABBAD8AQABCAEEAQgBDAEEAQgBEAEMARABFAEMARABGAEUARgBHAEUARgBIAEcASABJAEcASABKAEkASgBLAEkASgA6AEsAOgA4AEsASgBMADoASgBNAEwATQBOAEwATQBPAE4ATwBQAE4ATwBRAFAA"),
+"material": SubResource("StandardMaterial3D_qp6eo"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 82,
+"vertex_data": PackedByteArray("fmyGAaUtfArCkoYBAAD/v8KShgGlLf+/lqmGAcE4/79+bIYBAAB8CrW1hgGYEP+/B2oAAMUufAqJtYYBhkX/v+5RAAAbDHwKOMqGAbMi/79NRAAAdxT/v1O/hgFNVP+//l8AABEz/7+124YBTzr/v2kyAAArJf+/OMCGAcpU/78aUwAArTv/v/jnhgHcVv+/WiIAAE88/7/6soYBeFz/v11GAADPSf+/tPSGAQFg/7+hGAAAdFT/v/6qhgGpa/+/HEAAAARU/7+w/IYBDnD/v38NAACqXv+/EaWGATJ6/78PTAAA+V3/v///hgEVf/+/VAMAAEZu/792pYYBAY3/v9RVAABebf+//f2GAcOR/78AAAAATIT/vyWqhgFZnv+/w1kAAAp+/79M+IYBjKL/v/UBhgHLlP+/nrGGAZyp/782WYYBtY7/v7PphgH6s/+/KQgAAHCl/78JtoYB7K7/vwtYAABCmP+/Kt2GAYO5/78/FQAAp7P/v7qyhgGqtP+/BlQAANah/7/r2IYBdsL/vx8ihgEXuP+/M6aGAdLC/7/5SYYByKz/vy/JhgGH3P+/8SWGAZ3B/7/Xl4YBosz/v8pLhgEes/+/YraGAWvt/78BKoYBLcj/v32NhgEj0f+/CKyGAe3x/793hoYBVNH/vyOUhgE//P+/X32GARfS/7/FfIYB////v3pqhgFLzv+/S2SGAZz7/78QW4YBOsX/v4NNhgEz8P+/xFCGAbi5/7/xPYYBfOP/v3lOhgHvtf+/mDWGAeva/7/qTYYBWbX/v1cyhgGn1f+/fUyGAdmz/7+xJ4YBVsb/vxgzhgHF2P+/AyAAAArH/7/+LwAA4OD/v3gJAAA42v+/dBkAAA/0/7/Pipe6////f////3////9/z4qXuv///3/Pipe6////f8+Kl7r///9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_bp4c0")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_o6xl0"]
 size = Vector3(7.32373, 1, 7.52708)
@@ -427,6 +460,38 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_d6rpj")
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v3eiu"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_jbbwn"]
+_surfaces = [{
+"aabb": AABB(-4.07494, -0.793452, -5.43957, 8.14989, 1e-05, 9.5144),
+"format": 34896613377,
+"index_count": 12,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAwAEAAEAAwAFAAQA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 6,
+"vertex_data": PackedByteArray("AAAAAP//AAD//wAAuCQAAP//AAD//wAAAAAAALgkAAAQ4IYBAAAAAJgghgEAAAAA")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_7dg0t"]
+resource_name = "ship 5_0_Plane_001"
+_surfaces = [{
+"aabb": AABB(-4.07494, -0.793452, -5.43957, 8.14989, 1e-05, 9.5144),
+"attribute_data": PackedByteArray("AAD/////AAD/////AAAAAP//AAAAAAAA"),
+"format": 34896613399,
+"index_count": 12,
+"index_data": PackedByteArray("AAABAAIAAAADAAEAAwAEAAEAAwAFAAQA"),
+"material": SubResource("StandardMaterial3D_v3eiu"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 6,
+"vertex_data": PackedByteArray("AAAAAP///7///wAAuCT/v///AAD///+/AAAAALgk/78Q4IYBAAD/v5gghgEAAP+/////f////3////9/////f////3////9/")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_jbbwn")
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wfkwr"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_os5ah"]
@@ -566,71 +631,14 @@ shadow_mesh = SubResource("ArrayMesh_1o2do")
 [sub_resource type="BoxShape3D" id="BoxShape3D_og1vs"]
 size = Vector3(12.0803, 1, 1.98102)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qp6eo"]
+[sub_resource type="BoxShape3D" id="BoxShape3D_2wyq8"]
+size = Vector3(8.15796, 1, 2.74088)
 
-[sub_resource type="ArrayMesh" id="ArrayMesh_bp4c0"]
-_surfaces = [{
-"aabb": AABB(-23.1618, -0.789845, -20.2217, 46.4586, 1e-05, 38.9453),
-"format": 34896613377,
-"index_count": 246,
-"index_data": PackedByteArray("AAABAAIAAQADAAIAAAAEAAEAAQAFAAMABAAAAAYABQAHAAMABAAGAAgABQAJAAcACgAIAAYACQALAAcACgAGAAwACQANAAsADgAKAAwADQAPAAsADgAMABAADQARAA8AEgAOABAAEQATAA8AEgAQABQAEQAVABMAFgASABQAFQAXABMAFgAUABgAFQAZABcAGgAWABgAGQAbABcAGgAYABwAGQAdABsAHgAaABwAHQAfABsAHgAcACAAHQAhAB8AIgAeACAAIQAjAB8AIgAgACQAIQAlACMAJgAiACQAJQAnACMAJgAkACgAJQApACcAKgAmACgAKQArACcAKgAoACwAKQAtACsALgAqACwALQAvACsALgAsADAALQAxAC8AMgAuADAAMQAzAC8AMgAwADQAMQA1ADMANgAyADQANQA3ADMANgA0ADgANQA5ADcAOgA2ADgAOQA7ADcAOQA8ADsAPAA9ADsAPAA+AD0APgA/AD0APgBAAD8AQABBAD8AQABCAEEAQgBDAEEAQgBEAEMARABFAEMARABGAEUARgBHAEUARgBIAEcASABJAEcASABKAEkASgBLAEkASgA6AEsAOgA4AEsASgBMADoASgBNAEwATQBOAEwATQBPAE4ATwBQAE4ATwBRAFAA"),
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 82,
-"vertex_data": PackedByteArray("fmyGAaUtAADCkoYBAAAAAMKShgGlLQAAlqmGAcE4AAB+bIYBAAAAALW1hgGYEAAAB2oAAMUuAACJtYYBhkUAAO5RAAAbDAAAOMqGAbMiAABNRAAAdxQAAFO/hgFNVAAA/l8AABEzAAC124YBTzoAAGkyAAArJQAAOMCGAcpUAAAaUwAArTsAAPjnhgHcVgAAWiIAAE88AAD6soYBeFwAAF1GAADPSQAAtPSGAQFgAAChGAAAdFQAAP6qhgGpawAAHEAAAARUAACw/IYBDnAAAH8NAACqXgAAEaWGATJ6AAAPTAAA+V0AAP//hgEVfwAAVAMAAEZuAAB2pYYBAY0AANRVAABebQAA/f2GAcORAAAAAAAATIQAACWqhgFZngAAw1kAAAp+AABM+IYBjKIAAPUBhgHLlAAAnrGGAZypAAA2WYYBtY4AALPphgH6swAAKQgAAHClAAAJtoYB7K4AAAtYAABCmAAAKt2GAYO5AAA/FQAAp7MAALqyhgGqtAAABlQAANahAADr2IYBdsIAAB8ihgEXuAAAM6aGAdLCAAD5SYYByKwAAC/JhgGH3AAA8SWGAZ3BAADXl4YBoswAAMpLhgEeswAAYraGAWvtAAABKoYBLcgAAH2NhgEj0QAACKyGAe3xAAB3hoYBVNEAACOUhgE//AAAX32GARfSAADFfIYB//8AAHpqhgFLzgAAS2SGAZz7AAAQW4YBOsUAAINNhgEz8AAAxFCGAbi5AADxPYYBfOMAAHlOhgHvtQAAmDWGAevaAADqTYYBWbUAAFcyhgGn1QAAfUyGAdmzAACxJ4YBVsYAABgzhgHF2AAAAyAAAArHAAD+LwAA4OAAAHgJAAA42gAAdBkAAA/0AAA=")
-}]
-blend_shape_mode = 0
-
-[sub_resource type="ArrayMesh" id="ArrayMesh_n6f6y"]
-resource_name = "ship 5_0_Plane"
-_surfaces = [{
-"aabb": AABB(-23.1618, -0.789845, -20.2217, 46.4586, 1e-05, 38.9453),
-"attribute_data": PackedByteArray("AAD/////AAD//////////wAAAAD//wAA/////////////wAA//8AAP//AAD/////////////AAD//wAA/////////////wAA//8AAP////////////8AAP//AAD/////////////AAD//wAA/////////////wAA//8AAP////////////8AAP//AAD/////////////AAD//wAA/////////////wAA//8AAP////////////8AAP//AAD/////////////AAD//wAA/////////////wAA//8AAP////////////8AAP//AAD///////8AAP///////wAA////////AAD///////8AAP///////wAA////////AAD///////8AAP///////wAA////////AAD//wAA//8AAP//AAD//wAA//8AAA=="),
-"format": 34896613399,
-"index_count": 246,
-"index_data": PackedByteArray("AAABAAIAAQADAAIAAAAEAAEAAQAFAAMABAAAAAYABQAHAAMABAAGAAgABQAJAAcACgAIAAYACQALAAcACgAGAAwACQANAAsADgAKAAwADQAPAAsADgAMABAADQARAA8AEgAOABAAEQATAA8AEgAQABQAEQAVABMAFgASABQAFQAXABMAFgAUABgAFQAZABcAGgAWABgAGQAbABcAGgAYABwAGQAdABsAHgAaABwAHQAfABsAHgAcACAAHQAhAB8AIgAeACAAIQAjAB8AIgAgACQAIQAlACMAJgAiACQAJQAnACMAJgAkACgAJQApACcAKgAmACgAKQArACcAKgAoACwAKQAtACsALgAqACwALQAvACsALgAsADAALQAxAC8AMgAuADAAMQAzAC8AMgAwADQAMQA1ADMANgAyADQANQA3ADMANgA0ADgANQA5ADcAOgA2ADgAOQA7ADcAOQA8ADsAPAA9ADsAPAA+AD0APgA/AD0APgBAAD8AQABBAD8AQABCAEEAQgBDAEEAQgBEAEMARABFAEMARABGAEUARgBHAEUARgBIAEcASABJAEcASABKAEkASgBLAEkASgA6AEsAOgA4AEsASgBMADoASgBNAEwATQBOAEwATQBPAE4ATwBQAE4ATwBRAFAA"),
-"material": SubResource("StandardMaterial3D_qp6eo"),
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 82,
-"vertex_data": PackedByteArray("fmyGAaUtfArCkoYBAAD/v8KShgGlLf+/lqmGAcE4/79+bIYBAAB8CrW1hgGYEP+/B2oAAMUufAqJtYYBhkX/v+5RAAAbDHwKOMqGAbMi/79NRAAAdxT/v1O/hgFNVP+//l8AABEz/7+124YBTzr/v2kyAAArJf+/OMCGAcpU/78aUwAArTv/v/jnhgHcVv+/WiIAAE88/7/6soYBeFz/v11GAADPSf+/tPSGAQFg/7+hGAAAdFT/v/6qhgGpa/+/HEAAAARU/7+w/IYBDnD/v38NAACqXv+/EaWGATJ6/78PTAAA+V3/v///hgEVf/+/VAMAAEZu/792pYYBAY3/v9RVAABebf+//f2GAcOR/78AAAAATIT/vyWqhgFZnv+/w1kAAAp+/79M+IYBjKL/v/UBhgHLlP+/nrGGAZyp/782WYYBtY7/v7PphgH6s/+/KQgAAHCl/78JtoYB7K7/vwtYAABCmP+/Kt2GAYO5/78/FQAAp7P/v7qyhgGqtP+/BlQAANah/7/r2IYBdsL/vx8ihgEXuP+/M6aGAdLC/7/5SYYByKz/vy/JhgGH3P+/8SWGAZ3B/7/Xl4YBosz/v8pLhgEes/+/YraGAWvt/78BKoYBLcj/v32NhgEj0f+/CKyGAe3x/793hoYBVNH/vyOUhgE//P+/X32GARfS/7/FfIYB////v3pqhgFLzv+/S2SGAZz7/78QW4YBOsX/v4NNhgEz8P+/xFCGAbi5/7/xPYYBfOP/v3lOhgHvtf+/mDWGAeva/7/qTYYBWbX/v1cyhgGn1f+/fUyGAdmz/7+xJ4YBVsb/vxgzhgHF2P+/AyAAAArH/7/+LwAA4OD/v3gJAAA42v+/dBkAAA/0/7/Pipe6////f////3////9/z4qXuv///3/Pipe6////f8+Kl7r///9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/////f////3////9/")
-}]
-blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_bp4c0")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v3eiu"]
-
-[sub_resource type="ArrayMesh" id="ArrayMesh_jbbwn"]
-_surfaces = [{
-"aabb": AABB(-4.07494, -0.793452, -5.43957, 8.14989, 1e-05, 9.5144),
-"format": 34896613377,
-"index_count": 12,
-"index_data": PackedByteArray("AAABAAIAAAADAAEAAwAEAAEAAwAFAAQA"),
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 6,
-"vertex_data": PackedByteArray("AAAAAP//AAD//wAAuCQAAP//AAD//wAAAAAAALgkAAAQ4IYBAAAAAJgghgEAAAAA")
-}]
-blend_shape_mode = 0
-
-[sub_resource type="ArrayMesh" id="ArrayMesh_7dg0t"]
-resource_name = "ship 5_0_Plane_001"
-_surfaces = [{
-"aabb": AABB(-4.07494, -0.793452, -5.43957, 8.14989, 1e-05, 9.5144),
-"attribute_data": PackedByteArray("AAD/////AAD/////AAAAAP//AAAAAAAA"),
-"format": 34896613399,
-"index_count": 12,
-"index_data": PackedByteArray("AAABAAIAAAADAAEAAwAEAAEAAwAFAAQA"),
-"material": SubResource("StandardMaterial3D_v3eiu"),
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 6,
-"vertex_data": PackedByteArray("AAAAAP///7///wAAuCT/v///AAD///+/AAAAALgk/78Q4IYBAAD/v5gghgEAAP+/////f////3////9/////f////3////9/")
-}]
-blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_jbbwn")
+[sub_resource type="BoxShape3D" id="BoxShape3D_vxglm"]
+size = Vector3(5.24194, 1, 4.51459)
 
 [node name="Node3D" type="Node3D"]
+script = ExtResource("1_jbj1t")
 
 [node name="Player" parent="." instance=ExtResource("1_sugp2")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, -0.334, 0)
@@ -926,6 +934,11 @@ shape = SubResource("BoxShape3D_y6deb")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.09445, 0.0260315, -13.3112)
 shape = SubResource("BoxShape3D_y6deb")
 
+[node name="Plane" type="MeshInstance3D" parent="Ship + Floor"]
+material_override = ExtResource("15_jkv2x")
+mesh = SubResource("ArrayMesh_n6f6y")
+skeleton = NodePath("")
+
 [node name="ship 5_0" parent="." instance=ExtResource("4_trceg")]
 
 [node name="Cylinder_021" parent="ship 5_0" index="0"]
@@ -1188,6 +1201,11 @@ material_override = ExtResource("8_85g3d")
 mesh = SubResource("ArrayMesh_o8ppa")
 skeleton = NodePath("")
 
+[node name="Plane_001" type="MeshInstance3D" parent="Lander"]
+material_override = ExtResource("15_jkv2x")
+mesh = SubResource("ArrayMesh_7dg0t")
+skeleton = NodePath("")
+
 [node name="ropes" type="Node3D" parent="."]
 
 [node name="Cylinder_021" type="MeshInstance3D" parent="ropes"]
@@ -1210,9 +1228,43 @@ transform = Transform3D(0, 0.746189, 0.665735, -1, 0, 2.98023e-08, 2.98023e-08, 
 mesh = SubResource("ArrayMesh_exti1")
 skeleton = NodePath("")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="Label manager" type="Node3D" parent="."]
+script = ExtResource("14_a8y0u")
 
-[node name="stranded label" type="Label" parent="CanvasLayer"]
+[node name="intro label" type="Label3D" parent="Label manager"]
+transform = Transform3D(1.33013, 0, 0, 0, -5.81417e-08, 1.33013, 0, -1.33013, -5.81417e-08, -15, 1.63089, -1.92939)
+text = "*Controllers VERY recommended*
+Controls (for ps4 controller/keyboard):
+Left joystick/wasd - Push in a direction
+Right Bumper/R - Respawn
+X/space - Grab onto a net
+ "
+
+[node name="Interact_Next Message" type="Label3D" parent="Label manager"]
+transform = Transform3D(1.33013, 0, 0, 0, -5.81417e-08, 1.33013, 0, -1.33013, -5.81417e-08, -15, 1.63089, -1.17878)
+text = "Square/shift - Interact/Next Message"
+
+[node name="Area3D" type="Area3D" parent="Label manager"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Label manager/Area3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 16.0051)
+shape = SubResource("BoxShape3D_og1vs")
+
+[node name="thrust label" type="Label3D" parent="Label manager"]
+transform = Transform3D(2.3495, 0, 0, 0, -1.027e-07, 2.3495, 0, -2.3495, -1.027e-07, 0, 1.631, 18.9312)
+
+[node name="lander hitbox" type="Area3D" parent="Label manager"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Label manager/lander hitbox"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.71746)
+shape = SubResource("BoxShape3D_2wyq8")
+
+[node name="lander label" type="Label3D" parent="Label manager"]
+transform = Transform3D(1.397, 0, 0, 0, -6.10647e-08, 1.397, 0, -1.397, -6.10647e-08, 0, 1.631, 3.90084)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Label manager"]
+
+[node name="stranded label" type="Label" parent="Label manager/CanvasLayer"]
 offset_left = 644.0
 offset_top = 38.0
 offset_right = 1117.0
@@ -1221,34 +1273,29 @@ theme_override_constants/outline_size = 20
 theme_override_font_sizes/font_size = 27
 text = "Press the Right Bumper to respawn"
 
-[node name="Label manager" type="Node3D" parent="."]
-script = ExtResource("14_a8y0u")
+[node name="top left" type="Label" parent="Label manager/CanvasLayer"]
+visible = false
+offset_left = 30.0
+offset_top = 38.0
+offset_right = 503.0
+offset_bottom = 83.0
+scale = Vector2(0.776782, 0.776782)
+theme_override_constants/outline_size = 7
+theme_override_font_sizes/font_size = 27
+text = "Try to give your keycard access using
+the pc console in the right dome"
 
-[node name="intro label" type="Label3D" parent="Label manager"]
-transform = Transform3D(1.33013, 0, 0, 0, -5.81417e-08, 1.33013, 0, -1.33013, -5.81417e-08, -15, 1.63089, -1.92939)
-text = "Your Goal:
-Descend to the planet below, using the lander in the middle of the ship
-Step One:
-Stop the ship by turning off the thrusters at the base of the ship"
+[node name="Timer" type="Timer" parent="Label manager"]
+wait_time = 0.3
 
-[node name="thrust label" type="Label3D" parent="Label manager"]
-transform = Transform3D(2.3495, 0, 0, 0, -1.027e-07, 2.3495, 0, -2.3495, -1.027e-07, 0, 1.631, 18.9312)
+[node name="PC hit" type="Area3D" parent="Label manager"]
 
-[node name="Area3D" type="Area3D" parent="Label manager"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Label manager/PC hit"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.9957, 0, 0.0648499)
+shape = SubResource("BoxShape3D_vxglm")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Label manager/Area3D"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 16.0051)
-shape = SubResource("BoxShape3D_og1vs")
-
-[node name="Plane" type="MeshInstance3D" parent="."]
-material_override = ExtResource("15_jkv2x")
-mesh = SubResource("ArrayMesh_n6f6y")
-skeleton = NodePath("")
-
-[node name="Plane_001" type="MeshInstance3D" parent="."]
-material_override = ExtResource("15_jkv2x")
-mesh = SubResource("ArrayMesh_7dg0t")
-skeleton = NodePath("")
+[node name="dome pc label" type="Label3D" parent="Label manager"]
+transform = Transform3D(1.65347, 0, 0, 0, -7.22752e-08, 1.65347, 0, -1.65347, -7.22752e-08, 15.0089, 1.631, -1.72138)
 
 [connection signal="body_entered" from="Killbox" to="Player" method="_on_killbox_body_entered"]
 [connection signal="body_exited" from="Killbox" to="Player" method="_on_killbox_body_exited"]
@@ -1258,6 +1305,11 @@ skeleton = NodePath("")
 [connection signal="body_exited" from="camera zoom" to="Player" method="_on_camera_zoom_body_exited"]
 [connection signal="body_entered" from="Label manager/Area3D" to="Label manager" method="_on_area_3d_body_entered"]
 [connection signal="body_exited" from="Label manager/Area3D" to="Label manager" method="_on_area_3d_body_exited"]
+[connection signal="body_entered" from="Label manager/lander hitbox" to="Label manager" method="_on_lander_hitbox_body_entered"]
+[connection signal="body_exited" from="Label manager/lander hitbox" to="Label manager" method="_on_lander_hitbox_body_exited"]
+[connection signal="timeout" from="Label manager/Timer" to="Label manager" method="_on_timer_timeout"]
+[connection signal="body_entered" from="Label manager/PC hit" to="Label manager" method="_on_pc_hit_body_entered"]
+[connection signal="body_exited" from="Label manager/PC hit" to="Label manager" method="_on_pc_hit_body_exited"]
 
 [editable path="nets/nets2"]
 [editable path="ship 5_0"]

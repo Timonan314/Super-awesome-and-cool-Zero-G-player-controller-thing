@@ -1,7 +1,7 @@
 extends RigidBody3D
 @onready var camera_rig: Marker3D = $CameraRig
 @onready var camera_3d: Camera3D = $CameraRig/Camera3D
-@onready var stranded_label: Label = $"../CanvasLayer/stranded label"
+@onready var stranded_label: Label = $"../Label manager/CanvasLayer/stranded label"
 
 
 var in_killbox = false
