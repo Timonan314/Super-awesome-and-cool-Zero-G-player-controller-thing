@@ -1,5 +1,6 @@
 ea4bc82a6ad023ab7ee23ee620429895
-::res://::1755290994
+::res://::1755446037
+end.tscn::PackedScene::1256205022900221047::1755445530::0::1::::<><><>0<>0<><>::
 Net Tileset.tres::MeshLibrary/MeshLibrary::3926941332415503891::1754425514::0::1::::<><><>0<>0<><>::
 nets.glb::PackedScene/PackedScene::8379179905000561764::1754930610::1755123734::1::::<><><>0<>0<>d1cd8a03b83025a960aaf2e875779dc8<>res://.godot/imported/nets.glb-0d45d7a1b1e0b5dcec101353b5c8564b.scn::uid://40exur7ktt5a::::res://nets_a stupid fucking net.png
 nets_a stupid fucking net.png::CompressedTexture2D/CompressedTexture2D::2087370928782056640::1754930610::1755123733::1::::<><><>0<>0<>20c5d16946ca52637f250e8209bac5fb<>res://.godot/imported/nets_a stupid fucking net.png-8ba4d6d82e4febda9c10c1fed837fbc2.s3tc.ctex::
@@ -13,9 +14,10 @@ heartbeat.gd::GDScript/GDScript::4425880247686044560::1754253595::0::1::::<>RefC
 plugin.cfg::TextFile/TextFile::-1::1754253595::0::1::::<><><>0<>0<><>::
 wakatime.gd::GDScript/GDScript::2212951550464744269::1754253595::0::1::::<>EditorPlugin<><>0<>1<><>::
 ::res://godot-uplead-test/::1755120870
-::res://models/::1755197213
+::res://models/::1755305329
 net tile no tex.glb::PackedScene/PackedScene::1329700821593288809::1754418659::1755123735::1::::<><><>0<>0<>6ec95a0552379252d975a7bed67e6281<>res://.godot/imported/net tile no tex.glb-3cd83b49899d2e31246bdd53ab468b95.scn::uid://dgy3vrac0gbot::::res://models/net tile no tex_5.png
 net tile no tex_5.png::CompressedTexture2D/CompressedTexture2D::7631678649495865075::1754418659::1755123734::1::::<><><>0<>0<>085a8a982d7e6ee934d182a355231376<>res://.godot/imported/net tile no tex_5.png-da21c6cb9d0780537e77bf7b08600168.s3tc.ctex::
+pc screen.glb::PackedScene/PackedScene::3320040108039053373::1755305329::1755305329::1::::<><><>0<>0<>636244ec8f4fb7222304edea9a0b03fd<>res://.godot/imported/pc screen.glb-5b498fae35be76db47b6bc220da65135.scn::
 player.glb::PackedScene/PackedScene::5231454103554885202::1754254530::1755123735::1::::<><><>0<>0<>08712d2d276333ae6910680202665459<>res://.godot/imported/player.glb-874246918b1d1ae729e6f5a64d32052b.scn::
 ship 4.0.glb::PackedScene/PackedScene::8979598854942981920::1754933980::1755123735::1::::<><><>0<>0<>0dfb2b34bca9d194bec8f286784358d1<>res://.godot/imported/ship 4.0.glb-6ba0cbf7fb0f44fb2850f6de6e57cd96.scn::
 ship 5.0.glb::PackedScene/PackedScene::2196047464905246928::1755197213::1755197213::1::::<><><>0<>0<>9c8a09817f94c357a4aecf24a0eb8e18<>res://.godot/imported/ship 5.0.glb-daeafaf2b0af1c328423f17f654c1354.scn::
@@ -31,17 +33,20 @@ test tile tex_space texture layer 2.png::CompressedTexture2D/CompressedTexture2D
 7.png::CompressedTexture2D/CompressedTexture2D::1258965532784526842::1754415928::1755123734::1::::<><><>0<>0<>523303f2d9adeebb3beb9e9ade0ca530<>res://.godot/imported/7.png-bd06bf382c281d3ddd0817f6e303c1a8.ctex::
 8.png::CompressedTexture2D/CompressedTexture2D::5614830213699384391::1754415928::1755123733::1::::<><><>0<>0<>84833ae1dd40e3cf4f303f1c95fe6a3a<>res://.godot/imported/8.png-8d8b785adba5616923aca9207a6dbf11.ctex::
 9.png::CompressedTexture2D/CompressedTexture2D::5150536625563474702::1754415928::1755123733::1::::<><><>0<>0<>9671be2378165fabbc365689895a5d31<>res://.godot/imported/9.png-1a6add2023ec61e0911e927ca25ec3ca.ctex::
-::res://scenes/::1755290976
-label_manager.gd::GDScript::9152564456565233482::1755290976::0::1::::<>Node3D<><>0<>0<><>::
-main.tscn::PackedScene::6763954601008083120::1755290976::0::1::::<><><>0<>0<><>::uid://ch48177rh34uc::::res://scripts/Global.gd<>uid://wmskj6ey3bni::::res://scenes/player.tscn<>uid://6j1t0ryf1bky::::res://models/ship 5.0.glb<>uid://boxe3d8ajpwrh::::res://textures/ship tex/thruster.tres<>uid://drm64smf6k6ls::::res://nets.glb<>uid://d5t1coiuomjv::::res://textures/net tex.tres<>uid://5y884c3yigfm::::res://textures/test tile tex.glb<>uid://dq7dd7u7whmmc::::res://textures/ship tex/wall.tres<>uid://moplc7v5cfdf::::res://textures/space layers tex/layer 2.tres<>uid://b7ufh56l3l3bl::::res://textures/space layers tex/layer 3.tres<>uid://c0otv7qsgvl1m::::res://textures/ship tex/desk.tres<>uid://b721tryww8fe0::::res://textures/ship tex/monitor.tres<>uid://ge4e4r2yw5o7::::res://textures/space layers tex/layer 1.tres<>uid://40exur7ktt5a::::res://nets_a stupid fucking net.png<>uid://d3ntntx0svat3::::res://scenes/label_manager.gd<>uid://bq4rd4kh26jys::::res://textures/ship tex/floor.tres
+::res://scenes/::1755445530
+label_3d.gd::GDScript/GDScript::6164842713202012866::1755373360::0::1::::<>Label3D<><>0<>0<><>::
+label_manager.gd::GDScript/GDScript::9152564456565233482::1755395064::0::1::::<>Node3D<><>0<>0<><>::
+main.tscn::PackedScene::6763954601008083120::1755445530::0::1::::<><><>0<>0<><>::uid://ch48177rh34uc::::res://scripts/Global.gd<>uid://wmskj6ey3bni::::res://scenes/player.tscn<>uid://6j1t0ryf1bky::::res://models/ship 5.0.glb<>uid://boxe3d8ajpwrh::::res://textures/ship tex/thruster.tres<>uid://drm64smf6k6ls::::res://nets.glb<>uid://d5t1coiuomjv::::res://textures/net tex.tres<>uid://5y884c3yigfm::::res://textures/test tile tex.glb<>uid://dq7dd7u7whmmc::::res://textures/ship tex/wall.tres<>uid://moplc7v5cfdf::::res://textures/space layers tex/layer 2.tres<>uid://b7ufh56l3l3bl::::res://textures/space layers tex/layer 3.tres<>uid://c0otv7qsgvl1m::::res://textures/ship tex/desk.tres<>uid://b721tryww8fe0::::res://textures/ship tex/monitor.tres<>uid://ge4e4r2yw5o7::::res://textures/space layers tex/layer 1.tres<>uid://40exur7ktt5a::::res://nets_a stupid fucking net.png<>uid://d3ntntx0svat3::::res://scenes/label_manager.gd<>uid://bq4rd4kh26jys::::res://textures/ship tex/floor.tres
 net lib.tscn::PackedScene/PackedScene::7628508994931679406::1755123250::0::1::::<><><>0<>0<><>::uid://s7d8i4r7iuld::::res://models/net tile no tex.glb<>uid://ylardxl1a5gb::::res://textures/png tileset/1.tres<>uid://b28r5clb0cswr::::res://textures/png tileset/2.tres<>uid://by2ggy4yobwgr::::res://textures/png tileset/3.tres<>uid://bafgquydqghek::::res://textures/png tileset/4.tres<>uid://cglpdic8fljll::::res://textures/png tileset/5.tres<>uid://dlrvak4hsvnhb::::res://textures/png tileset/6.tres<>uid://f3oyyw0mqvex::::res://textures/png tileset/7.tres<>uid://lvt74lmls8bf::::res://textures/png tileset/8.tres<>uid://cwpwp5q0y411e::::res://textures/png tileset/9.tres
-player.tscn::PackedScene/PackedScene::1570038377708279142::1755123250::0::1::::<><><>0<>0<><>::uid://cqluif6uyt6mi::::res://scripts/rigid_body_3d.gd<>uid://cgsfjxgh0281s::::res://models/player.glb
-::res://scripts/::1755287515
-Global.gd::GDScript/GDScript::5326082050086820110::1755216982::0::1::::<>Node3D<><>0<>0<><>::
-rigid_body_3d.gd::GDScript::5919799958543197428::1755287515::0::1::::<>RigidBody3D<><>0<>0<><>::
-::res://textures/::1755194501
+pc screen.tscn::PackedScene::5952911552980958407::1755445530::0::1::::<><><>0<>0<><>::uid://6j1t0ryf1bky::::res://models/ship 5.0.glb<>uid://dq7dd7u7whmmc::::res://textures/ship tex/wall.tres<>uid://boxe3d8ajpwrh::::res://textures/ship tex/thruster.tres<>uid://c0otv7qsgvl1m::::res://textures/ship tex/desk.tres<>uid://b721tryww8fe0::::res://textures/ship tex/monitor.tres<>uid://5y884c3yigfm::::res://textures/test tile tex.glb<>uid://b7ufh56l3l3bl::::res://textures/space layers tex/layer 3.tres<>uid://moplc7v5cfdf::::res://textures/space layers tex/layer 2.tres<>uid://ge4e4r2yw5o7::::res://textures/space layers tex/layer 1.tres<>uid://d5t1coiuomjv::::res://textures/net tex.tres<>uid://40exur7ktt5a::::res://nets_a stupid fucking net.png<>uid://bq4rd4kh26jys::::res://textures/ship tex/floor.tres<>uid://drm64smf6k6ls::::res://nets.glb<>uid://bnkittkcbr6v6::::res://models/pc screen.glb<>uid://ct3kb870nkeow::::res://scenes/label_3d.gd
+player.tscn::PackedScene::1570038377708279142::1755445530::0::1::::<><><>0<>0<><>::uid://cqluif6uyt6mi::::res://scripts/rigid_body_3d.gd<>uid://cgsfjxgh0281s::::res://models/player.glb
+::res://scripts/::1755445530
+Global.gd::GDScript::5326082050086820110::1755445530::0::1::::<>Node3D<><>0<>0<><>::
+rigid_body_3d.gd::GDScript/GDScript::5919799958543197428::1755397056::0::1::::<>RigidBody3D<><>0<>0<><>::
+::res://textures/::1755305363
 a stupid fucking net.png::CompressedTexture2D/CompressedTexture2D::9114439805544338478::1754333002::1755123733::1::::<><><>0<>0<>084f985fa1fcc01bb3c696fcc910b7f5<>res://.godot/imported/a stupid fucking net.png-c70c7bda7b2b8a44e1367eb92832de5f.s3tc.ctex::
 net tex.tres::StandardMaterial3D/StandardMaterial3D::273698044104717223::1755122913::0::1::::<><><>0<>0<><>::uid://d24dqyybgmnes::::res://textures/a stupid fucking net.png
+pc scren.tres::StandardMaterial3D/StandardMaterial3D::7692168309701806031::1755305363::0::1::::<><><>0<>0<><>::
 test tile tex.glb::PackedScene/PackedScene::2157274494769909518::1755017758::1755123735::1::::<><><>0<>0<>e42dcdc1232185c4338bd7c940ad2721<>res://.godot/imported/test tile tex.glb-e902537142bdb508fdfb31f144204bd2.scn::uid://bdi3gsv8oxs78::::res://textures/test tile tex_space texture.png<>uid://cb7gb86yt2d3r::::res://textures/test tile tex_space texture layer 2.png<>uid://cbatvpr5m0ouv::::res://textures/test tile tex_space texture layer 3.png
 test tile tex_space texture layer 2.png::CompressedTexture2D/CompressedTexture2D::4909458169181048861::1755123734::1755123735::1::::<><><>0<>0<>af5d33807af20ce76379d1041182e9d7<>res://.godot/imported/test tile tex_space texture layer 2.png-02364558e05c349e89a95d9a3f47bac6.s3tc.ctex::
 test tile tex_space texture layer 3.png::CompressedTexture2D/CompressedTexture2D::4844222151050825597::1755123735::1755123736::1::::<><><>0<>0<>2d50da791415fb1deee2e7fa2b936a34<>res://.godot/imported/test tile tex_space texture layer 3.png-ceaa98eb6cbdb58506bc43d139f27c76.s3tc.ctex::
@@ -65,16 +70,16 @@ test tile tex_space texture.png::CompressedTexture2D/CompressedTexture2D::261521
 8.tres::StandardMaterial3D/StandardMaterial3D::816641521851804203::1755122913::0::1::::<><><>0<>0<><>::uid://b0b2eflqhpq0d::::res://textures/png tileset/8.png
 9.png::CompressedTexture2D/CompressedTexture2D::6054775969152961051::1754417553::1755123733::1::::<><><>0<>0<>86dec9a358e5e1d27399786376035ef7<>res://.godot/imported/9.png-ef4b91844007af6e0425cab4e1967891.s3tc.ctex::
 9.tres::StandardMaterial3D/StandardMaterial3D::6349325756069750248::1755122913::0::1::::<><><>0<>0<><>::uid://csi8jmudw7gb8::::res://textures/png tileset/9.png
-::res://textures/ship tex/::1755280394
+::res://textures/ship tex/::1755445353
 desk.tres::StandardMaterial3D/StandardMaterial3D::6557656577719184116::1755122913::0::1::::<><><>0<>0<><>::
-floor.tres::StandardMaterial3D::3570348222008654318::1755280394::0::1::::<><><>0<>0<><>::
+floor.tres::StandardMaterial3D::3570348222008654318::1755445353::0::1::::<><><>0<>0<><>::
 monitor.tres::StandardMaterial3D/StandardMaterial3D::4689815382368412509::1755122913::0::1::::<><><>0<>0<><>::
 thruster.tres::StandardMaterial3D/StandardMaterial3D::3416838261730570985::1755122913::0::1::::<><><>0<>0<><>::
-wall.tres::StandardMaterial3D::8348532858904663522::1755280394::0::1::::<><><>0<>0<><>::
-::res://textures/space layers tex/::1755280394
+wall.tres::StandardMaterial3D::8348532858904663522::1755445353::0::1::::<><><>0<>0<><>::
+::res://textures/space layers tex/::1755445353
 layer 1.tres::StandardMaterial3D/StandardMaterial3D::431160059508838084::1755044061::0::1::::<><><>0<>0<><>::uid://hvvsnsuldpfh::::res://textures/space layers tex/space texture layer 3.png
-layer 2.tres::StandardMaterial3D::872097966312436367::1755280394::0::1::::<><><>0<>0<><>::uid://cqmta3adselk4::::res://textures/space layers tex/space texture layer 2.png
-layer 3.tres::StandardMaterial3D::4674068944839612501::1755280394::0::1::::<><><>0<>0<><>::uid://b12xlnpkpqva6::::res://textures/space layers tex/space texture.png
+layer 2.tres::StandardMaterial3D::872097966312436367::1755445353::0::1::::<><><>0<>0<><>::uid://cqmta3adselk4::::res://textures/space layers tex/space texture layer 2.png
+layer 3.tres::StandardMaterial3D::4674068944839612501::1755445353::0::1::::<><><>0<>0<><>::uid://b12xlnpkpqva6::::res://textures/space layers tex/space texture.png
 space texture layer 2.png::CompressedTexture2D/CompressedTexture2D::5921790492320335037::1754445340::1755123733::1::::<><><>0<>0<>dc4a28da8aec835bf42c64a1cab4b3dc<>res://.godot/imported/space texture layer 2.png-0749c7a804e305d9ab12a47b490389ee.s3tc.ctex::
 space texture layer 3.png::CompressedTexture2D/CompressedTexture2D::535981750973440821::1754445728::1755123733::1::::<><><>0<>0<>c21a5973f19fd8bacbffeafda4a72b7a<>res://.godot/imported/space texture layer 3.png-f2aef9e16d1cbe8610df5d53a40d3d2b.s3tc.ctex::
 space texture.png::CompressedTexture2D/CompressedTexture2D::4268485658658810083::1754445060::1755123733::1::::<><><>0<>0<>df8b7e4286f4f7b2154b8404fa5c0ce4<>res://.godot/imported/space texture.png-5310923de597aa10befc49d66417d145.s3tc.ctex::

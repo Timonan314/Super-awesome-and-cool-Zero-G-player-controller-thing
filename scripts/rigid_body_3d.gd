@@ -2,29 +2,53 @@ extends RigidBody3D
 @onready var camera_rig: Marker3D = $CameraRig
 @onready var camera_3d: Camera3D = $CameraRig/Camera3D
 @onready var stranded_label: Label = $"../Label manager/CanvasLayer/stranded label"
+@onready var lander: Node3D = $"../Lander"
+@onready var player: Node3D = $player
+@onready var lander_label: Label3D = $"../Label manager/lander label"
+@onready var descent_post_camera_timer: Timer = $"../descent post camera timer"
+@onready var descent_timer: Timer = $"../descent timer"
 
 
+
+var going_down = false
 var in_killbox = false
-var near_thrust = false
 var SPEED = 3
 var input_dir = Vector2(0,0)
 var touching_wall = false
 var direction
 var in_net = true
-var camera_speed = 0.01
+var camera_speed = 0
+var camera_height = 16
+var timer_started = false
 func _ready() -> void:
 	camera_3d.position.y = 6.651
 	camera_rig.top_level = true
+	if Global.stage == 4:
+		position.x = 16.884
 func _process(_delta: float) -> void:
-	if near_thrust == true:
-		if camera_3d.position.y < 16:
-			camera_speed = 0.02
-			camera_speed += 0.001
+	if Global.extra_thrust == true:
+		camera_height = 32
+		camera_speed = 0.06
+	else:
+		camera_height = 16
+		camera_speed = 0.02
+	
+	print(going_down)
+	
+	if Global.near_thrust == true:
+		if camera_3d.position.y < camera_height:
 			camera_3d.position.y += camera_speed
-	if near_thrust == false:
+		if Global.extra_thrust == true:
+			if timer_started == false:
+				descent_post_camera_timer.start()
+				timer_started = true
+			if going_down == true:
+				lander.position.y -= camera_speed
+				player.position.y -= camera_speed
+				lander_label.position.y -= camera_speed
+
+	if Global.near_thrust == false:
 		if camera_3d.position.y > 6.651:
-			camera_speed = 0.02
-			camera_speed += 0.001
 			camera_3d.position.y -= camera_speed
 
 	camera_rig.global_transform.origin = global_transform.origin
@@ -77,8 +101,20 @@ func _on_nets_body_exited(_body: Node3D) -> void:
 #camera stuff
 func _on_camera_zoom_body_entered(body: Node3D) -> void:
 	if body.name == "Player":
-		near_thrust = true
+		Global.near_thrust = true
 func _on_camera_zoom_body_exited(body: Node3D) -> void:
 	if body.name == "Player":
-		near_thrust = false
+		Global.near_thrust = false
 #camera stuff over
+
+
+func _on_descent_post_camera_timer_timeout() -> void:
+	print("gsgsgsgs")
+	going_down = true
+	descent_timer.start()
+
+
+func _on_descent_timer_timeout() -> void:
+	get_tree().change_scene_to_file("res://end.tscn")
+	
+	

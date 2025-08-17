@@ -3,5 +3,6 @@ res://textures/ship tex/wall.tres
 res://textures/space layers tex/layer 2.tres
 res://textures/space layers tex/layer 3.tres
 res://textures/ship tex/floor.tres
-res://scenes/label_manager.gd
-res://scripts/Global.gd
+res://scenes/pc screen.tscn
+res://scenes/player.tscn
+res://end.tscn
