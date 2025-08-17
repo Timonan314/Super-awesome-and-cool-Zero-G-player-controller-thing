@@ -1,5 +1,5 @@
 extends Node3D
-var stage = 4
+var stage = 1
 var descending = false
 var near_thrust = false
 var extra_thrust = false

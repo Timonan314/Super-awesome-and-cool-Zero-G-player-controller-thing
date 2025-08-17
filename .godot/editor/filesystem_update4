@@ -6,3 +6,4 @@ res://textures/ship tex/floor.tres
 res://scenes/pc screen.tscn
 res://scenes/player.tscn
 res://end.tscn
+res://scripts/Global.gd
