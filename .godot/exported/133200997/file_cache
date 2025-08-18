@@ -1,0 +1,27 @@
+res://addons/wakatime/api_key_prompt.tscn::76cab8a69d51fccc49bd9c5efd460913::1754253595::res://.godot/exported/133200997/export-1b7894baa5e4566362e8d9f199347505-api_key_prompt.scn
+res://scenes/main.tscn::b239c01b7fe66a8655fdf21a8bce1768::1755533456::res://.godot/exported/133200997/export-3ad5c15c4f3250da0cc7c1af1770d85f-main.scn
+res://scenes/net lib.tscn::5fc8520f47276442680207be022dd5fc::1755123250::res://.godot/exported/133200997/export-d480d75144745f87aae95e149bac694f-net lib.scn
+res://scenes/pc screen.tscn::d36b35c059cde07332db19b41b8c198d::1755533331::res://.godot/exported/133200997/export-40a274ccd755d40b506a0c2a7717337b-pc screen.scn
+res://scenes/player.tscn::d66e28a84d0f9b64ee3bee380762c074::1755533331::res://.godot/exported/133200997/export-234fb6894ec6226e856ab7f825500d3d-player.scn
+res://textures/png tileset/1.tres::fe3a1aac01752cab905fe2f0d6930026::1755122913::res://.godot/exported/133200997/export-6b846372bc672f6954efbaff688b1c90-1.res
+res://textures/png tileset/2.tres::29d4f36c4da5d627495b43055feae7bf::1755122913::res://.godot/exported/133200997/export-4e850e68448ab034ed663753d13dcec5-2.res
+res://textures/png tileset/3.tres::0ae8105f1a8f7850b1151731ebab81ca::1755122913::res://.godot/exported/133200997/export-52afd884d21655666ead58a0b1345b81-3.res
+res://textures/png tileset/4.tres::6ee6efe98a8d236a1da49d3e93f726df::1755122913::res://.godot/exported/133200997/export-eed13ea1578209dad531d27277244c79-4.res
+res://textures/png tileset/5.tres::ceb1aeaef9be2536c0388233d23a649d::1755122913::res://.godot/exported/133200997/export-72bd2d5f9887b4e7502ad028281fdf93-5.res
+res://textures/png tileset/6.tres::121fe91efcbf0fdb5c6161341f0162ee::1755122913::res://.godot/exported/133200997/export-016ade4207d4eb0147fa213479bd7f0c-6.res
+res://textures/png tileset/7.tres::562718a84276a5fdce66e56e4da0eec4::1755122913::res://.godot/exported/133200997/export-06f65be6e525f6b86a582e2c31da8307-7.res
+res://textures/png tileset/8.tres::25ddcc050001635d8ad70d30bdfa763f::1755122913::res://.godot/exported/133200997/export-472efd6a2ccbcac4a2ca8e28de4b4f6d-8.res
+res://textures/png tileset/9.tres::138fe96864829b1a01d0110e2481cee9::1755122913::res://.godot/exported/133200997/export-2b62d542483aa3529f6331fe48a47ae8-9.res
+res://textures/ship tex/desk.tres::6dcd925909bdb6756799a0c885cbc22d::1755122913::res://.godot/exported/133200997/export-d8259c60248d95d27d84bcc1e81d24df-desk.res
+res://textures/ship tex/floor.tres::2668c3915cbe4f38679a1cf9849e07b8::1755529676::res://.godot/exported/133200997/export-8f17e3c5311f6ac5280eb6c9d9e47092-floor.res
+res://textures/ship tex/monitor.tres::750ceb8c7c0b0bccf13dc1427b2e6891::1755122913::res://.godot/exported/133200997/export-56341be132fffacc5d8a13962a350884-monitor.res
+res://textures/ship tex/thruster.tres::4320109bbdfc9cb39080addb0924439c::1755122913::res://.godot/exported/133200997/export-7c8e92ca7449efa10fe771f4ae9c1b96-thruster.res
+res://textures/ship tex/wall.tres::d4f91770cc48991d7459f4a4ef4dfe00::1755529676::res://.godot/exported/133200997/export-cab345e197124fa453d77571bb91091a-wall.res
+res://textures/space layers tex/layer 1.tres::fe51668565d962106bf504b076d61f7b::1755044061::res://.godot/exported/133200997/export-c5c6d7a09895fa60c28043ce588b8dea-layer 1.res
+res://textures/space layers tex/layer 2.tres::600a6b72a18ecc8a1c0eddf62f901d71::1755529676::res://.godot/exported/133200997/export-12f3fc22b5a2249870bcb09b6dff8c98-layer 2.res
+res://textures/space layers tex/layer 3.tres::73e0f5ed28cc2d366a70996d09993617::1755529676::res://.godot/exported/133200997/export-b091439a998f1c470029771cf037cf2c-layer 3.res
+res://textures/net tex.tres::fd4088dc142d2c003c81755c301c0667::1755122913::res://.godot/exported/133200997/export-76c09d602024b5ae17a4f95962c007e4-net tex.res
+res://textures/pc scren.tres::86e9f414131ef25c513b0adff7440405::1755305363::res://.godot/exported/133200997/export-2430dd7aba9a4a8b929d788bb8b24ed5-pc scren.res
+res://end.tscn::475e58cc02114c45a8cfa294b5931b49::1755533331::res://.godot/exported/133200997/export-5531a63abc2695741fdeadb2e5ad0ff4-end.scn
+res://Net Tileset.tres::dd28280cc651d8d29814dfac04088725::1754425514::res://.godot/exported/133200997/export-0f0e5cba81694f0ead991ab8d613260b-Net Tileset.res
+res://textures/ship tex/player.tres::203f6a7c2a76b85212be1a1a394672b6::1755531704::res://.godot/exported/133200997/export-2ffb5f4379c4af4fb1e887e603f97bad-player.res

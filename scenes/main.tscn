@@ -1,4 +1,4 @@
-[gd_scene load_steps=116 format=4 uid="uid://c3mrlxyvx1kx1"]
+[gd_scene load_steps=115 format=4 uid="uid://c3mrlxyvx1kx1"]
 
 [ext_resource type="Script" uid="uid://ch48177rh34uc" path="res://scripts/Global.gd" id="1_jbj1t"]
 [ext_resource type="PackedScene" uid="uid://wmskj6ey3bni" path="res://scenes/player.tscn" id="1_sugp2"]
@@ -632,14 +632,10 @@ shadow_mesh = SubResource("ArrayMesh_tel4y")
 size = Vector3(12.0803, 1, 1.98102)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_2wyq8"]
-size = Vector3(8.15796, 1, 7.61955)
+size = Vector3(8.15796, 1, 2.63866)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_vxglm"]
 size = Vector3(5.24194, 1, 4.51459)
-
-[sub_resource type="Curve" id="Curve_jbj1t"]
-_data = [Vector2(0, 1), 0.0, 0.0, 0, 0, Vector2(1, 0.805), 0.0, 0.0, 0, 0]
-point_count = 2
 
 [node name="Node3D" type="Node3D"]
 script = ExtResource("1_jbj1t")
@@ -1141,13 +1137,39 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.733167, 0)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="Lighting"]
 transform = Transform3D(0.965926, -1.13133e-08, 0.258819, -0.224144, 0.5, 0.836516, -0.12941, -0.866025, 0.482963, 0, 8.21418, 0)
-light_energy = 0.752
+light_energy = 0.2
 shadow_enabled = true
 
 [node name="DirectionalLight3D2" type="DirectionalLight3D" parent="Lighting"]
 transform = Transform3D(0.965926, 1.44962e-08, 0.258819, -0.25, -0.258819, 0.933013, 0.0669873, -0.965926, -0.25, 0, 8.21418, 0)
-light_energy = 0.752
+light_energy = 0.2
 shadow_enabled = true
+
+[node name="DirectionalLight3D3" type="DirectionalLight3D" parent="Lighting"]
+transform = Transform3D(0.995577, 4.10676e-09, -0.0939519, 0.0939519, -4.3518e-08, 0.995577, 0, -1, -4.37113e-08, 0, 4.76286, 0)
+visible = false
+light_energy = 0.2
+
+[node name="DirectionalLight3D4" type="DirectionalLight3D" parent="Lighting"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.32144, 0)
+light_energy = 0.215
+
+[node name="DirectionalLight3D5" type="DirectionalLight3D" parent="Lighting"]
+transform = Transform3D(-1, 0, -8.74228e-08, 0, 1, 0, 8.74228e-08, 0, -1, 0, 5.32144, 0)
+light_energy = 0.14
+
+[node name="DirectionalLight3D6" type="DirectionalLight3D" parent="Lighting"]
+transform = Transform3D(1, 0, 0, 0, -4.37114e-08, 1, 0, -1, -4.37114e-08, 0, 8.6673, 0)
+visible = false
+light_energy = 0.055
+
+[node name="DirectionalLight3D7" type="DirectionalLight3D" parent="Lighting"]
+transform = Transform3D(-4.11049e-08, 0.34015, -0.940371, 1.48684e-08, 0.940371, 0.34015, 1, -2.35173e-15, -4.37114e-08, 0, 5.32144, 0)
+light_energy = 0.307
+
+[node name="DirectionalLight3D8" type="DirectionalLight3D" parent="Lighting"]
+transform = Transform3D(2.94501e-08, -0.153296, 0.98818, 4.56859e-09, 0.98818, 0.153296, -1, 0, 2.98023e-08, 0, 5.32144, 0)
+light_energy = 0.16
 
 [node name="test tile tex" parent="." instance=ExtResource("8_tipki")]
 transform = Transform3D(107.385, 0, 0, 0, 47.4534, 0, 0, 0, 107.385, 0, -23.9048, 0)
@@ -1237,6 +1259,7 @@ script = ExtResource("14_a8y0u")
 
 [node name="intro label" type="Label3D" parent="Label manager"]
 transform = Transform3D(1.33013, 0, 0, 0, -5.81417e-08, 1.33013, 0, -1.33013, -5.81417e-08, -15, 1.63089, -1.92939)
+alpha_cut = 1
 text = "*Controllers VERY recommended*
 Controls (for ps4 controller/keyboard):
 Left joystick/wasd - Push in a direction
@@ -1246,6 +1269,7 @@ X/space - Grab onto a net
 
 [node name="Interact_Next Message" type="Label3D" parent="Label manager"]
 transform = Transform3D(1.33013, 0, 0, 0, -5.81417e-08, 1.33013, 0, -1.33013, -5.81417e-08, -15, 1.63089, -1.17878)
+alpha_cut = 1
 text = "Square/shift - Interact/Next Message"
 
 [node name="Area3D" type="Area3D" parent="Label manager"]
@@ -1256,15 +1280,17 @@ shape = SubResource("BoxShape3D_og1vs")
 
 [node name="thrust label" type="Label3D" parent="Label manager"]
 transform = Transform3D(2.3495, 0, 0, 0, -1.027e-07, 2.3495, 0, -2.3495, -1.027e-07, 0, 1.631, 18.9312)
+alpha_cut = 1
 
 [node name="lander hitbox" type="Area3D" parent="Label manager"]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Label manager/lander hitbox"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.278127)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2.76857)
 shape = SubResource("BoxShape3D_2wyq8")
 
 [node name="lander label" type="Label3D" parent="Label manager"]
 transform = Transform3D(1.397, 0, 0, 0, -6.10647e-08, 1.397, 0, -1.397, -6.10647e-08, 0, 1.631, 3.90084)
+alpha_cut = 1
 
 [node name="descent start timer" type="Timer" parent="Label manager/lander label"]
 wait_time = 0.5
@@ -1272,20 +1298,20 @@ wait_time = 0.5
 [node name="CanvasLayer" type="CanvasLayer" parent="Label manager"]
 
 [node name="stranded label" type="Label" parent="Label manager/CanvasLayer"]
-offset_left = 644.0
-offset_top = 38.0
-offset_right = 1117.0
-offset_bottom = 83.0
+offset_left = 336.0
+offset_top = 291.0
+offset_right = 809.0
+offset_bottom = 336.0
 theme_override_constants/outline_size = 20
 theme_override_font_sizes/font_size = 27
 text = "Press the Right Bumper to respawn"
 
 [node name="top left" type="Label" parent="Label manager/CanvasLayer"]
 visible = false
-offset_left = 30.0
-offset_top = 38.0
-offset_right = 503.0
-offset_bottom = 83.0
+offset_left = -550.0
+offset_top = -303.0
+offset_right = -70.0
+offset_bottom = -226.0
 scale = Vector2(0.776782, 0.776782)
 theme_override_constants/outline_size = 7
 theme_override_font_sizes/font_size = 27
@@ -1303,18 +1329,13 @@ shape = SubResource("BoxShape3D_vxglm")
 
 [node name="dome pc label" type="Label3D" parent="Label manager"]
 transform = Transform3D(1.65347, 0, 0, 0, -7.22752e-08, 1.65347, 0, -1.65347, -7.22752e-08, 15.0089, 1.631, -1.72138)
+alpha_cut = 1
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="top left" type="Label3D" parent="Label manager"]
+transform = Transform3D(1.45905, 0, 0, 0, -6.37773e-08, 1.45905, 0, -1.45905, -6.37773e-08, 0, 1.67743, 4.32845)
 visible = false
-
-[node name="Line2D" type="Line2D" parent="CanvasLayer"]
-position = Vector2(-311, 50)
-points = PackedVector2Array(405.87, 192, 770, 477)
-width_curve = SubResource("Curve_jbj1t")
-default_color = Color(0.41, 0.764, 1, 1)
-joint_mode = 1
-begin_cap_mode = 2
-end_cap_mode = 2
+alpha_cut = 1
+text = "Try to give your keycard access using the pc console in the right dome"
 
 [node name="descent post camera timer" type="Timer" parent="."]
 wait_time = 2.0

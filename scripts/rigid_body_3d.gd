@@ -33,7 +33,6 @@ func _process(_delta: float) -> void:
 		camera_height = 16
 		camera_speed = 0.02
 	
-	print(going_down)
 	
 	if Global.near_thrust == true:
 		if camera_3d.position.y < camera_height:
@@ -109,7 +108,6 @@ func _on_camera_zoom_body_exited(body: Node3D) -> void:
 
 
 func _on_descent_post_camera_timer_timeout() -> void:
-	print("gsgsgsgs")
 	going_down = true
 	descent_timer.start()
 

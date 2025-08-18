@@ -11,9 +11,9 @@ extends Node3D
 @onready var plane_001: MeshInstance3D = $"../test tile tex/Plane_001"
 @onready var plane_002: MeshInstance3D = $"../test tile tex/Plane_002"
 @onready var lander_label: Label3D = $"lander label"
-@onready var top_left: Label = $"CanvasLayer/top left"
 @onready var dome_pc_label: Label3D = $"dome pc label"
 @onready var descent_start_timer: Timer = $"lander label/descent start timer"
+@onready var top_left: Label3D = $"top left"
 
 
 const lander_0 = "go stop the ship before starting the Lander"
@@ -23,7 +23,7 @@ const lander_3 = "Click 'Square' to insert keycard"
 const lander_4 = "ACCESS GRANTED"
 const lander_5 = "...Descending..."
 
-var lander_selection = 0
+var lander_selection = -1
 var in_lander_pc = false
 var timeroneshotthing = 0
 
@@ -67,6 +67,7 @@ func _ready() -> void:
 		descend to the planet below to complete your task"
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
+	print(in_lander_pc)
 	if thrust_selection > 1:
 		if not(ship_speed - 0.00001 == 0 or ship_speed - 0.00001 < 0):
 			ship_speed -= 0.000035
@@ -108,7 +109,7 @@ func _process(_delta: float) -> void:
 	if in_lander_pc == true and Global.stage < 2:
 		lander_selection = 0
 	if in_lander_pc == true and Global.stage == 2:
-		if lander_selection == 0:
+		if lander_selection < 0:
 			lander_selection = 1
 	if in_lander_pc == true and Global.stage == 2 and Input.is_action_just_pressed("square"):
 		if lander_selection == 1:
@@ -119,6 +120,7 @@ func _process(_delta: float) -> void:
 	if Global.stage == 4 and lander_label.text == lander_2:
 		lander_selection = 3
 		lander_label.modulate = Color(1.0, 1.0, 1.0)
+		top_left.visible = false
 	if lander_selection == 3 and in_lander_pc == true and Input.is_action_just_pressed("square"):
 		lander_selection = 4
 		descent_start_timer.start()
@@ -136,8 +138,10 @@ func _process(_delta: float) -> void:
 		lander_label.modulate = Color(1.0, 1.0, 1.0)
 	
 	##apply the lander selection
-	if lander_selection == 0:
+	if lander_selection == 0 and in_lander_pc == true:
 		lander_label.text = lander_0
+	if lander_selection == 0 and in_lander_pc == false:
+		lander_label.text = ""
 	if lander_selection == 1:
 		lander_label.text = lander_1
 	if lander_selection == 2:
@@ -185,7 +189,6 @@ func _on_lander_hitbox_body_entered(body: Node3D) -> void:
 func _on_lander_hitbox_body_exited(body: Node3D) -> void:
 	if body.name == "Player":
 		in_lander_pc = false
-	top_left.visible = false
 
 
 func _on_timer_timeout() -> void:

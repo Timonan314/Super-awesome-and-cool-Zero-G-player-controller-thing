@@ -1,9 +1,11 @@
+Label3D
+Camera2D
+DirectionalLight3D
 Label
 ColorRect
 Timer
 Line2D
 CanvasLayer
-Label3D
 Node3D
 Camera3D
 Area3D
