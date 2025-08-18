@@ -27,12 +27,13 @@ var lander_selection = -1
 var in_lander_pc = false
 var timeroneshotthing = 0
 
-const intro_1 = "*Controllers VERY recommended*
-Controls (for ps4 controller/keyboard):
-Left joystick/wasd - Push in a direction
-Right Bumper/R - Respawn
-X/space - Grab onto a net
-Square/shift - Interact/Next Message"
+const intro_1 = "You are stuck on a spaceship orbiting a planet, you need to
+navigate in zero-G, so you have to jump between nets in your ship.
+You press and hold 'Space' to grip a net, and while grabbed on, you
+can use WASD to move, and if you release 'Space' while in motion,
+you go flying, and you can't move until you grab another net
+Press 'R' to reset location
+Shift - Interact/Next Message"
 const intro_2 = "Your Goal:
 Descend to the planet below, using the Lander in the middle of the ship
 Step One:

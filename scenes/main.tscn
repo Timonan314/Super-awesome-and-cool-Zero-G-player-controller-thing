@@ -1260,17 +1260,18 @@ script = ExtResource("14_a8y0u")
 [node name="intro label" type="Label3D" parent="Label manager"]
 transform = Transform3D(1.33013, 0, 0, 0, -5.81417e-08, 1.33013, 0, -1.33013, -5.81417e-08, -15, 1.63089, -1.92939)
 alpha_cut = 1
-text = "*Controllers VERY recommended*
-Controls (for ps4 controller/keyboard):
-Left joystick/wasd - Push in a direction
-Right Bumper/R - Respawn
-X/space - Grab onto a net
- "
+text = "You are stuck on a spaceship orbiting a planet, you need to
+navigate in zero-G, so you have to jump between nets in your ship.
+You press and hold 'Space' to grip a net, and while grabbed on, you
+can use WASD to move, and if you release 'Space' while in motion,
+you go flying, and you can't move until you grab another net
+press 'R' to reset location
+Shift - Interact/Next Message"
 
 [node name="Interact_Next Message" type="Label3D" parent="Label manager"]
-transform = Transform3D(1.33013, 0, 0, 0, -5.81417e-08, 1.33013, 0, -1.33013, -5.81417e-08, -15, 1.63089, -1.17878)
+transform = Transform3D(1.33013, 0, 0, 0, -5.81417e-08, 1.33013, 0, -1.33013, -5.81417e-08, -15, 1.63089, -1.02708)
 alpha_cut = 1
-text = "Square/shift - Interact/Next Message"
+text = "Shift - Interact/Next Message"
 
 [node name="Area3D" type="Area3D" parent="Label manager"]
 
@@ -1298,10 +1299,10 @@ wait_time = 0.5
 [node name="CanvasLayer" type="CanvasLayer" parent="Label manager"]
 
 [node name="stranded label" type="Label" parent="Label manager/CanvasLayer"]
-offset_left = 336.0
-offset_top = 291.0
-offset_right = 809.0
-offset_bottom = 336.0
+offset_left = 869.0
+offset_top = 30.0
+offset_right = 1342.0
+offset_bottom = 75.0
 theme_override_constants/outline_size = 20
 theme_override_font_sizes/font_size = 27
 text = "Press the Right Bumper to respawn"

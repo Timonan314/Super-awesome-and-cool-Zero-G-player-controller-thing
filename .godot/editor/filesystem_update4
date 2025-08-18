@@ -1,4 +1,5 @@
 res://scenes/main.tscn
+res://textures/ship tex/player.tres
 res://textures/ship tex/wall.tres
 res://textures/space layers tex/layer 2.tres
 res://textures/space layers tex/layer 3.tres
@@ -6,6 +7,4 @@ res://textures/ship tex/floor.tres
 res://scenes/pc screen.tscn
 res://scenes/player.tscn
 res://end.tscn
-res://textures/ship tex/player.tres
 res://scenes/label_manager.gd
-res://scripts/rigid_body_3d.gd
